@@ -1,0 +1,42 @@
+# dependencies
+node_modules/
+demo/node_modules/
+
+# build outputs
+dist/
+demo/dist/
+demo/dist-ssr/
+
+# test & coverage
+coverage/
+*.lcov
+
+# logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# cache
+.vite/
+demo/.vite/
+*.tsbuildinfo
+
+# env / local overrides
+.env
+.env.*
+!.env.example
+*.local
+
+# editors & OS
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
